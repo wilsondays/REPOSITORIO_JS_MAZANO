@@ -1,0 +1,18 @@
+let a = parseInt(prompt("Digite o valor de A:"));
+let b = parseInt(prompt("Digite o valor de B:"));
+let c = parseInt(prompt("Digite o valor de C:"));
+let d = parseInt(prompt("Digite o valor de D:"));
+let soma_ab = a + b;
+let soma_ac = a + c;
+let soma_ad = a + d;            
+let soma_bc = b + c;
+let soma_bd = b + d;
+let soma_cd = c + d;
+let mult_ab = a * b;
+let mult_ac = a * c;
+let mult_ad = a * d;            
+let mult_bc = b * c;
+let mult_bd = b * d;
+let mult_cd = c * d;
+alert(`Valores lidos: A=${a}, B=${b}, C=${c}, D=${d}\n\nResultados das Adições:\nA + B = ${soma_ab}\nA + C = ${soma_ac}\nA + D = ${soma_ad}\nB + C = ${soma_bc}\nB + D = ${soma_bd}\nC + D = ${soma_cd}\n\nResultados das Multiplicações:\nA * B = ${mult_ab}\nA * C = ${mult_ac}\nA * D = ${mult_ad}\nB * C = ${mult_bc}\nB * D = ${mult_bd}\nC * D = ${mult_cd}`);
+document.write(`<h3>Valores lidos:</h3>A = ${a}<br>B = ${b}<br>C = ${c}<br>D = ${d}<br><br><h3>Resultados das Adições:</h3>A + B = ${soma_ab}<br>A + C = ${soma_ac}<br>A + D = ${soma_ad}<br>B + C = ${soma_bc}<br>B + D = ${soma_bd}<br>C + D = ${soma_cd}<br><br><h3>Resultados das Multiplicações:</h3>A * B = ${mult_ab}<br>A * C = ${mult_ac}<br>A * D = ${mult_ad}<br>B * C = ${mult_bc}<br>B * D = ${mult_bd}<br>C * D = ${mult_cd}`);
